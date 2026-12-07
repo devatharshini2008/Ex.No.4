@@ -54,7 +54,6 @@ Prompt:
 Expected Output:
 
 <img width="525" height="353" alt="experiment4_zero-shot_prompting_expected_output" src="https://github.com/user-attachments/assets/e89fa0d9-189d-4b9d-9deb-6d786165f319" />
-
 IoT-based smart manufacturing uses sensors to collect machine data. Embedded controllers process the data and send it to cloud platforms. This helps industries monitor machines, detect faults and improve production efficiency.
 
 ### 2. Few-shot Prompting
@@ -86,7 +85,6 @@ Give the output in the same input-and-solution format."
 Expected Output:
 
 <img width="442" height="353" alt="experiment4_few-shot_prompting_expected_output" src="https://github.com/user-attachments/assets/b70ed752-ce3d-46fa-ad52-2d637656fbee" />
-
 High energy consumption – Optimize machine operation and reduce unnecessary power usage.
 
 Low production speed – Check machine performance and identify possible faults.
@@ -104,7 +102,6 @@ Prompt:
 Expected Output:
 
 <img width="518" height="353" alt="experiment4_chain_of_thought_prompting_expected_output" src="https://github.com/user-attachments/assets/cf684c54-a4c3-413a-b805-46e72d5d64ac" />
-
 Sensors collect machine temperature and vibration data.
 
 The controller receives the sensor data.
@@ -128,7 +125,6 @@ Prompt:
 Expected Output:
 
 <img width="699" height="297" alt="experiment4_persona_pattern_expected_output (2)" src="https://github.com/user-attachments/assets/fb136d06-5728-4036-b900-a5cba25aceb3" />
-
 As an Industrial Automation Engineer, I would design a smart manufacturing system using:
 
 Temperature and vibration sensors.
@@ -158,7 +154,6 @@ Create a detailed prompt that could generate this solution. Include the scenario
 Expected Output:
 
 <img width="794" height="297" alt="experiment4_reverse_prompting_expected_output" src="https://github.com/user-attachments/assets/794bd9f5-4ec4-442d-9d22-ab596ec8b09d" />
-
 A suitable generated prompt:
 
 "Design an IoT-based smart manufacturing system using temperature and vibration sensors and an embedded controller. Explain how the system collects data, detects abnormal machine conditions and sends alerts to the maintenance team. Describe its benefits in reducing machine downtime."
@@ -172,9 +167,8 @@ Prompt:
 "Create a simple flowchart or graph showing the working of an IoT-based smart manufacturing system. Include the following components: Sensors, Embedded Controller, Cloud Platform, Data Analysis, Fault Detection, Alert System and Maintenance Team. Show the connections between these components and explain their functions."
 
 Expected Output:
-      
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/fd34fdc2-0866-4a7c-bec2-40252d0ad6c7" />
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/fd34fdc2-0866-4a7c-bec2-40252d0ad6c7" />
 The graph represents how machine data is collected, analysed and used to detect faults and schedule maintenance.
 
 ### 7. Active Prompting
@@ -188,7 +182,6 @@ Prompt:
 Expected Output:
 
 <img width="526" height="273" alt="experiment4_active_prompting_expected_output" src="https://github.com/user-attachments/assets/467f4316-a020-453e-999b-7517e7c6904e" />
-
 The AI tool may ask:
 
 What type of manufacturing industry is involved?
@@ -211,10 +204,7 @@ Based on the answers, the AI tool suggests a suitable smart manufacturing soluti
 
 Evaluation Method: Rubric-Based Evaluation
 
-Each AI tool can be evaluated using five criteria. Each criterion is given a score from 1 to 5.
-
 <img width="1350" height="816" alt="image" src="https://github.com/user-attachments/assets/3aebd7f9-2f26-494e-b099-a68e5d74878c" />
-
 Sample Evaluation Table:
 
 The following are illustrative scores. Actual scores should be filled in after testing the same prompts in all three AI tools.
@@ -224,8 +214,6 @@ The following are illustrative scores. Actual scores should be filled in after t
 ## 5. RESULT
 
 Different prompt patterns were successfully generated for the IoT-based smart manufacturing automation use case. The prompts were designed and compared using different AI tools.
-
-The rubric-based evaluation method helped assess the accuracy, relevance, clarity, completeness and practicality of the generated responses.
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/34041d13-2edd-4c0b-bf0d-6e25bd525d0f" />
 
